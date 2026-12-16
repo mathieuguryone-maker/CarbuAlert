@@ -5,9 +5,9 @@
     "e10_prix": 1.869
   },
   "30980002": {
-    "gazole_prix": 1.959,
-    "sp98_prix": 1.979,
-    "e10_prix": 1.879
+    "gazole_prix": 1.819,
+    "sp98_prix": 1.969,
+    "e10_prix": 1.869
   },
   "30000012": {
     "gazole_prix": 1.899,
@@ -16,12 +16,12 @@
     "e85_prix": 0.839
   },
   "30820002": {
-    "gazole_prix": 1.899,
-    "sp98_prix": 1.969,
+    "gazole_prix": 1.859,
+    "sp98_prix": 1.979,
     "e10_prix": 1.889
   },
   "30250001": {
-    "gazole_prix": 1.849,
+    "gazole_prix": 1.839,
     "sp98_prix": 1.959,
     "e10_prix": 1.859,
     "e85_prix": 0.839
